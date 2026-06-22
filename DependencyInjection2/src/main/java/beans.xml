@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+   <bean class="com.di.Employee" id ="emp">
+   <constructor-arg name="id" value="149"/>
+   <constructor-arg name="name" value="neha"/>
+   <constructor-arg name="salary" value="50000"/>
+   <constructor-arg name="roles">
+   
+   <list>
+   
+      
+       <value>Teaching Students</value>
+       <value>Preparing Qps</value>
+       <value>Validating Answer</value>
+      
+   </list>
+   
+   </constructor-arg>
+   
+   <constructor-arg name="team">
+   <map>
+   <entry key ="249" value ="vidhya"/>
+   <entry key ="349" value ="munni"/>
+   <entry key ="449" value ="anand kumar"/>
+   </map>
+   </constructor-arg>
+   
+   <constructor-arg name="address" ref ="obj"/>
+   </bean>
+   
+   
+   <bean class ="com.di.Address" id ="obj">
+   <constructor-arg name="hno" value ="4-49/42"/>
+   <constructor-arg name="street" value ="all out"/>
+   <constructor-arg name="pincode" value ="456789"/>
+   <constructor-arg name="city" value ="banguluru"/>
+   <constructor-arg name="state" value ="assam"/>
+   
+   </bean>
+
+</beans>
